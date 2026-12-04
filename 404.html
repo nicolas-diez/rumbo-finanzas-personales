@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumbo Coach cambió de dirección</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://nicolas-diez.github.io/rumbo-coach/">
+<script>
+/* Manda cada dirección vieja a su par en la nueva: la portada, los planes, la demo y cualquier otra. */
+(function () {
+  var VIEJO = "/rumbo-finanzas-personales", NUEVO = "https://nicolas-diez.github.io/rumbo-coach";
+  var camino = location.pathname.indexOf(VIEJO) === 0 ? location.pathname.slice(VIEJO.length) : "/";
+  if (camino === "" || camino === "/404.html") { camino = "/"; }
+  location.replace(NUEVO + camino + location.search + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://nicolas-diez.github.io/rumbo-coach/"></noscript>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#22264B;color:#fff;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;text-align:center;padding:24px}
+a{color:#F6C445}
+</style>
+</head>
+<body>
+<p>Rumbo Coach cambió de dirección.<br><a href="https://nicolas-diez.github.io/rumbo-coach/">Ir a la página nueva</a></p>
+</body>
+</html>
